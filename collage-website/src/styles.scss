@@ -1,1 +1,90 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global Design System & Variables */
+:root {
+  /* Color Palette */
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-dark: #1e3a8a;
+  --secondary-color: #0f172a;
+  --accent-color: #38bdf8;
+  --accent-amber: #f59e0b;
+  --accent-green: #16a34a;
+  
+  /* Backgrounds */
+  --bg-dark: #0f172a;
+  --bg-light: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-overlay: rgba(15, 23, 42, 0.88);
+  --bg-overlay-dark: rgba(15, 23, 42, 0.72);
+  --hero-overlay-gradient: linear-gradient(120deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.78) 50%, rgba(30, 58, 138, 0.50) 100%);
+  --page-header-gradient: linear-gradient(135deg, rgba(15, 23, 42, 0.90) 0%, rgba(30, 58, 138, 0.65) 100%);
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --text-main: #0f172a;
+  --text-sub: #334155;
+  --text-muted: #64748b;
+  --text-light: #cbd5e1;
+  --text-white: #ffffff;
+
+  /* Borders & Shadows */
+  --border-color: #e2e8f0;
+  --border-light: #f1f5f9;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* Category Badges */
+  --cat-science-bg: #e0f2fe;
+  --cat-science-text: #0284c7;
+  --cat-commerce-bg: #fef3c7;
+  --cat-commerce-text: #d97706;
+  --cat-arts-bg: #fce7f3;
+  --cat-arts-text: #db2777;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+/* Base Resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--bg-card);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.section-padding {
+  padding: clamp(2rem, 4vw + 1rem, 4rem) 0;
+}
+
+.bg-light {
+  background-color: var(--bg-light);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(0.85rem, 3vw, 1.25rem);
+}
+
+/* Header Banner Spacing for Inner Pages */
+.page-header, .dept-hero-banner {
+  margin-bottom: clamp(0.75rem, 1.5vw, 1.25rem) !important;
+}
