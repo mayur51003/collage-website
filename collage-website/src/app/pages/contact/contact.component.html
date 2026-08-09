@@ -1,0 +1,132 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title">Contact & Admission Inquiry</h1>
+    <p class="page-subtitle">Have questions about admissions or campus visits? Submit an inquiry and our desk will
+      respond within 24 hours.</p>
+  </div>
+</section>
+<section class="section-padding container">
+  <div class="contact-grid">
+    <!-- Form Section -->
+    <div class="form-container">
+      <app-section-title align="left" badge="ADMISSION 2025-26" title="Submit Admission Inquiry"
+        subtitle="Please fill out all required fields below accurately.">
+      </app-section-title>
+      <form [formGroup]="admissionForm" (ngSubmit)="onSubmit()" class="inquiry-form">
+        <!-- Full Name -->
+        <app-input label="Full Name" placeholder="e.g. Rahul Sharma" [required]="true"
+          [value]="admissionForm.get('fullName')?.value || ''" [errorMessage]="getErrorMessage('fullName')"
+          (valueChange)="onFieldChange('fullName', $event)">
+        </app-input>
+        <!-- Email & Phone Row -->
+        <div class="form-row">
+          <app-input label="Email Address" type="email" placeholder="e.g. rahul@example.com" [required]="true"
+            [value]="admissionForm.get('email')?.value || ''" [errorMessage]="getErrorMessage('email')"
+            (valueChange)="onFieldChange('email', $event)">
+          </app-input>
+          <app-input label="Phone Number" type="tel" placeholder="10-digit mobile number" [required]="true"
+            [value]="admissionForm.get('phone')?.value || ''" [errorMessage]="getErrorMessage('phone')"
+            (valueChange)="onFieldChange('phone', $event)">
+          </app-input>
+        </div>
+        <!-- Course Selection Row -->
+        <div class="form-row">
+          <div class="custom-select-group">
+            <label for="courseSelect" class="select-label">
+              Course Interested <span class="req">*</span>
+            </label>
+            <select id="courseSelect" formControlName="courseInterested" class="select-control"
+              [class.is-invalid]="isFieldInvalid('courseInterested')">
+              <option value="">-- Select Program --</option>
+              @for (dept of departments(); track dept.id) {
+              <optgroup [label]="dept.name + ' (' + dept.category + ')'">
+                @for (c of dept.courses; track c.id) {
+                <option [value]="c.name">{{ c.name }} ({{ c.code }})</option>
+                }
+              </optgroup>
+              }
+            </select>
+            @if (isFieldInvalid('courseInterested')) {
+            <span class="error-text">Please select a course program</span>
+            }
+          </div>
+          <div class="custom-select-group">
+            <label for="categorySelect" class="select-label">
+              Stream Category <span class="req">*</span>
+            </label>
+            <select id="categorySelect" formControlName="category" class="select-control"
+              [class.is-invalid]="isFieldInvalid('category')">
+              <option value="">-- Select Stream --</option>
+              <option value="Science">Science</option>
+              <option value="Commerce">Commerce</option>
+              <option value="Arts">Arts</option>
+            </select>
+            @if (isFieldInvalid('category')) {
+            <span class="error-text">Please select a stream category</span>
+            }
+          </div>
+        </div>
+        <!-- Address -->
+        <app-input label="Residential Address" placeholder="Enter your street, city, and pincode..." [required]="true"
+          [value]="admissionForm.get('address')?.value || ''" [errorMessage]="getErrorMessage('address')"
+          (valueChange)="onFieldChange('address', $event)">
+        </app-input>
+        <!-- Message -->
+        <app-input label="Additional Message / Questions (Optional)" [isTextarea]="true" [rows]="3"
+          placeholder="Any specific questions regarding fees, hostels, or merit scholarships..."
+          [value]="admissionForm.get('message')?.value || ''" (valueChange)="onFieldChange('message', $event)">
+        </app-input>
+        <!-- Submit CTA -->
+        <app-button type="submit" variant="primary" size="lg" [fullWidth]="true"
+          [loading]="submissionState().isSubmitting">
+          Submit Admission Inquiry <i class="bi bi-send-fill"></i>
+        </app-button>
+      </form>
+    </div>
+    <!-- Campus Contact Info Sidebar -->
+    <div class="info-sidebar">
+      <div class="sidebar-card">
+        <h3><i class="bi bi-buildings"></i> Campus Location</h3>
+        <p><i class="bi bi-geo-alt-fill text-blue"></i> Apex Campus, University Road, Academic Zone, City - 400001</p>
+        <p><i class="bi bi-telephone-fill text-blue"></i> Admission Desk: +91 98765 43210</p>
+        <p><i class="bi bi-envelope-fill text-blue"></i> admissions&#64;apexcollege.edu.in</p>
+        <p><i class="bi bi-clock-fill text-blue"></i> Mon - Sat: 9:00 AM - 5:00 PM</p>
+      </div>
+      <!-- Embedded Map -->
+      <div class="sidebar-card map-card">
+        <h3><i class="bi bi-map"></i> Campus Map</h3>
+        <div class="map-wrapper">
+          <iframe title="Apex College Location Map"
+            src="https://maps.google.com/maps?q=University+Road+Mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%"
+            height="220" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FAQ Accordion Section -->
+<section class="section-padding bg-light">
+  <div class="container">
+    <app-section-title badge="HELP & FAQ" title="Frequently Asked Questions"></app-section-title>
+    <div class="faq-container">
+      <app-accordion [items]="faqs()"></app-accordion>
+    </div>
+  </div>
+</section>
+<!-- Success Confirmation Modal -->
+<app-modal [isOpen]="submissionState().isSuccess" title="Inquiry Submitted Successfully!" (close)="onModalClose()">
+  <div class="success-modal-body">
+    <div class="success-icon"><i class="bi bi-check-circle-fill"></i></div>
+    <h3>Thank You, {{ admissionForm.get('fullName')?.value }}!</h3>
+    <p>Your admission inquiry for <strong>{{ admissionForm.get('courseInterested')?.value }}</strong> has been logged
+      successfully.</p>
+    <p class="ref-text">Reference Registration ID: <strong>#APEX-2025-{{ randomRef }}</strong></p>
+    <p class="sub-text">Our admissions counseling desk will reach out via email or phone within 24 hours.</p>
+  </div>
+  <div modal-footer>
+    <app-button variant="primary" size="md" (btnClick)="onModalClose()">
+      Close & Done
+    </app-button>
+  </div>
+</app-modal>

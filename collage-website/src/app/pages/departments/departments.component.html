@@ -1,0 +1,73 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title">Academic Departments</h1>
+    <p class="page-subtitle">Discover our specialized undergraduate and postgraduate degree programs in Science,
+      Commerce, and Arts.</p>
+  </div>
+</section>
+<section class="section-padding container">
+  <!-- Search & Category Filter Controls -->
+  <div class="filter-bar">
+    <div class="search-box">
+      <i class="bi bi-search search-icon"></i>
+      <input type="text" placeholder="Search department by name, code, or course..." [value]="searchQuery()"
+        (input)="onSearchInput($event)" class="search-input" />
+      @if (searchQuery()) {
+      <button class="clear-btn" (click)="clearSearch()">✕</button>
+      }
+    </div>
+    <div class="category-tabs">
+      @for (cat of categories; track cat) {
+      <button class="tab-btn" [class.active]="selectedCategory() === cat" (click)="selectCategory(cat)">
+        {{ cat }}
+      </button>
+      }
+    </div>
+  </div>
+  <!-- Results Summary -->
+  <div class="results-meta">
+    <p>Showing <strong>{{ filteredDepartments().length }}</strong> departments</p>
+  </div>
+  <!-- Departments Grid -->
+  <div class="departments-grid">
+    @for (dept of filteredDepartments(); track dept.id) {
+    <app-card [hoverable]="true" [imageUrl]="dept.image" [imageAlt]="dept.name">
+      <div card-header class="card-dept-header">
+        <span class="dept-category-badge" [class]="'cat-' + dept.category.toLowerCase()">{{ dept.category }}</span>
+        <span class="dept-code">{{ dept.code }}</span>
+      </div>
+      <h3 class="dept-name">{{ dept.name }}</h3>
+      <p class="dept-short">{{ dept.shortDescription }}</p>
+      <div class="dept-stats-row">
+        <div class="stat-pill"><i class="bi bi-clock"></i> {{ dept.duration }}</div>
+        <div class="stat-pill"><i class="bi bi-person-badge"></i> {{ dept.facultyCount }} Faculty</div>
+        <div class="stat-pill"><i class="bi bi-mortarboard"></i> {{ dept.studentCount }} Students</div>
+      </div>
+      <div class="courses-preview">
+        <strong>Courses Offered:</strong>
+        <ul>
+          @for (c of dept.courses; track c.id) {
+          <li>{{ c.name }} ({{ c.code }})</li>
+          }
+        </ul>
+      </div>
+      <div card-footer class="card-dept-footer">
+        <a [routerLink]="['/departments', dept.id]" class="w-full">
+          <app-button variant="primary" size="sm" [fullWidth]="true">
+            View Department Details <i class="bi bi-arrow-right-short"></i>
+          </app-button>
+        </a>
+      </div>
+    </app-card>
+    } @empty {
+    <div class="empty-state">
+      <i class="bi bi-search-heart empty-icon"></i>
+      <h3>No departments found</h3>
+      <p>Try searching for a different name or changing the category filter.</p>
+      <app-button variant="outline" size="sm" (btnClick)="resetFilters()">
+        Reset All Filters
+      </app-button>
+    </div>
+    }
+  </div>
+</section>

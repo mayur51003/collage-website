@@ -1,0 +1,93 @@
+@if (department(); as dept) {
+<!-- Department Detail Banner -->
+<section class="dept-hero-banner">
+  <div class="container">
+    <a routerLink="/departments" class="back-link">
+      <i class="bi bi-arrow-left"></i> Back to Departments
+    </a>
+    <div class="banner-content">
+      <span class="cat-pill" [class]="'cat-' + dept.category.toLowerCase()">{{ dept.category }} STREAM</span>
+      <h1 class="dept-title">{{ dept.name }} Department</h1>
+      <p class="dept-sub">{{ dept.shortDescription }}</p>
+      <div class="banner-stats">
+        <span><i class="bi bi-person-circle"></i> HoD: <strong>{{ dept.headOfDepartment }}</strong></span>
+        <span><i class="bi bi-calendar3"></i> Est: <strong>{{ dept.establishedYear }}</strong></span>
+        <span><i class="bi bi-mortarboard"></i> <strong>{{ dept.studentCount }}</strong> Enrolled Students</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-padding container detail-grid">
+  <!-- Main Content -->
+  <div class="main-info">
+    <!-- Overview -->
+    <div class="content-card">
+      <h2 class="card-heading"><i class="bi bi-card-text"></i> Department Overview</h2>
+      <p class="lead-p">{{ dept.description }}</p>
+    </div>
+    <!-- Courses List -->
+    <div class="content-card">
+      <h2 class="card-heading"><i class="bi bi-book"></i> Degree Courses Offered</h2>
+      <div class="courses-list">
+        @for (course of dept.courses; track course.id) {
+        <div class="course-item">
+          <div class="course-header">
+            <h3 class="course-name">{{ course.name }}</h3>
+            <span class="course-code-pill">{{ course.code }}</span>
+          </div>
+          <div class="course-meta">
+            <span><i class="bi bi-clock"></i> Duration: {{ course.duration }}</span>
+          </div>
+          <p class="course-desc">{{ course.description }}</p>
+        </div>
+        }
+      </div>
+    </div>
+    <!-- Facilities -->
+    <div class="content-card">
+      <h2 class="card-heading"><i class="bi bi-building-gear"></i> Department Facilities</h2>
+      <ul class="facilities-list">
+        @for (fac of dept.facilities; track fac) {
+        <li><i class="bi bi-check2-square text-blue"></i> {{ fac }}</li>
+        }
+      </ul>
+    </div>
+  </div>
+  <!-- Sidebar -->
+  <div class="sidebar-info">
+    <div class="side-card apply-card">
+      <h3>Interested in joining?</h3>
+      <p>Admissions for 2025-26 academic session are currently open for {{ dept.name }}.</p>
+      <a routerLink="/contact" class="w-full">
+        <app-button variant="primary" size="md" [fullWidth]="true">
+          Submit Inquiry Form <i class="bi bi-send-fill"></i>
+        </app-button>
+      </a>
+    </div>
+    <!-- Department Faculty -->
+    <div class="side-card faculty-side-card">
+      <h3>Department Faculty</h3>
+      <div class="faculty-mini-list">
+        @for (fac of facultyMembers(); track fac.id) {
+        <div class="fac-mini-item">
+          <div class="fac-icon"><i class="bi bi-person-fill"></i></div>
+          <div>
+            <h4 class="fac-name">{{ fac.name }}</h4>
+            <p class="fac-desig">{{ fac.designation }}</p>
+          </div>
+        </div>
+        }
+      </div>
+      <a routerLink="/faculty" class="view-fac-link">View Full Faculty Directory →</a>
+    </div>
+  </div>
+</section>
+} @else {
+<div class="container not-found-box">
+  <h2>Department Not Found</h2>
+  <p>The requested department does not exist or has been removed.</p>
+  <a routerLink="/departments">
+    <app-button variant="primary" size="md">Back to Departments</app-button>
+  </a>
+</div>
+}

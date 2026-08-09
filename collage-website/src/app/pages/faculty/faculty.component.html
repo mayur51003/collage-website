@@ -1,0 +1,87 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title">Faculty Directory</h1>
+    <p class="page-subtitle">Meet our distinguished professors, researchers, and academic mentors across all streams.
+    </p>
+  </div>
+</section>
+<section class="section-padding container">
+  <!-- Search & Department Filter Bar -->
+  <div class="filter-bar">
+    <div class="search-box">
+      <i class="bi bi-search search-icon"></i>
+      <input type="text" placeholder="Search faculty by name, qualification, or research area..."
+        [value]="searchQuery()" (input)="onSearchInput($event)" class="search-input" />
+      @if (searchQuery()) {
+      <button class="clear-btn" (click)="clearSearch()">✕</button>
+      }
+    </div>
+    <div class="dept-select-box">
+      <label for="deptSelect" class="filter-label"><i class="bi bi-funnel"></i> Department:</label>
+      <select id="deptSelect" [value]="selectedDept()" (change)="onDeptChange($event)" class="select-control">
+        <option value="All">All Departments</option>
+        @for (dept of departments(); track dept.id) {
+        <option [value]="dept.id">{{ dept.name }}</option>
+        }
+      </select>
+    </div>
+  </div>
+  <!-- Results Count -->
+  <div class="results-meta">
+    <p>Showing <strong>{{ filteredFaculty().length }}</strong> faculty members</p>
+  </div>
+  <!-- Faculty Grid -->
+  <div class="faculty-grid">
+    @for (fac of filteredFaculty(); track fac.id) {
+    <app-card [hoverable]="true">
+      <div card-header class="fac-card-header">
+        <img [src]="fac.image" [alt]="fac.name" class="fac-avatar-img" />
+        <div class="fac-main-meta">
+          <span class="dept-badge">{{ fac.departmentName }}</span>
+          <h3 class="fac-name">{{ fac.name }}</h3>
+          <p class="fac-desig">{{ fac.designation }}</p>
+        </div>
+      </div>
+      <div class="fac-body">
+        <div class="info-row">
+          <i class="bi bi-mortarboard-fill text-blue"></i>
+          <span>{{ fac.qualification }}</span>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-briefcase-fill text-blue"></i>
+          <span>{{ fac.experienceYears }} Years Teaching Experience</span>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-journal-code text-blue"></i>
+          <span><strong>Specialization:</strong> {{ fac.specialization }}</span>
+        </div>
+      </div>
+      <div card-footer class="fac-card-footer">
+        <a [href]="'mailto:' + fac.socials.email" class="email-btn" title="Send Email">
+          <i class="bi bi-envelope-fill"></i> {{ fac.socials.email }}
+        </a>
+        <div class="social-icon-group">
+          @if (fac.socials.linkedin) {
+          <a [href]="fac.socials.linkedin" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          }
+          @if (fac.socials.researchGate) {
+          <a [href]="fac.socials.researchGate" target="_blank" aria-label="ResearchGate"><i class="bi bi-book"></i></a>
+          }
+          @if (fac.socials.twitter) {
+          <a [href]="fac.socials.twitter" target="_blank" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          }
+        </div>
+      </div>
+    </app-card>
+    } @empty {
+    <div class="empty-state">
+      <i class="bi bi-person-x empty-icon"></i>
+      <h3>No faculty members found</h3>
+      <p>Try refining your search keyword or clearing the department filter.</p>
+      <app-button variant="outline" size="sm" (btnClick)="resetFilters()">
+        Reset Filters
+      </app-button>
+    </div>
+    }
+  </div>
+</section>

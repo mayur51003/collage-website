@@ -1,0 +1,164 @@
+<section class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <span class="hero-badge">
+      <i class="bi bi-award-fill"></i> NAAC 'A+' Grade Accredited College
+    </span>
+    <h1 class="hero-title">Empowering Young Minds for a Brighter Future</h1>
+    <p class="hero-subtitle">
+      Welcome to Apex College of Arts, Science & Commerce. Discover world-class education, state-of-the-art research
+      labs, and holistic career placement opportunities.
+    </p>
+    <div class="hero-cta-group">
+      <a routerLink="/contact">
+        <app-button variant="primary" size="lg">
+          Admissions Open 2025 <i class="bi bi-arrow-right-short"></i>
+        </app-button>
+      </a>
+      <a routerLink="/departments">
+        <app-button variant="outline" size="lg" class="btn-hero-light">
+          Explore Programs <i class="bi bi-compass"></i>
+        </app-button>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Key Stats Section -->
+<section class="stats-section">
+  <div class="container stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon"><i class="bi bi-mortarboard"></i></div>
+      <div class="stat-number">50+</div>
+      <div class="stat-label">Years of Excellence</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon"><i class="bi bi-people"></i></div>
+      <div class="stat-number">{{ stats.totalStudents }}+</div>
+      <div class="stat-label">Active Students</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon"><i class="bi bi-person-badge"></i></div>
+      <div class="stat-number">{{ stats.facultyCount }}+</div>
+      <div class="stat-label">Expert Faculty</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon"><i class="bi bi-trophy"></i></div>
+      <div class="stat-number">{{ stats.placementRate }}</div>
+      <div class="stat-label">Placement Record</div>
+    </div>
+  </div>
+</section>
+<!-- About Preview Section -->
+<section class="about-preview-section section-padding">
+  <div class="container about-grid">
+    <div class="about-image-wrapper">
+      <div class="image-accent"></div>
+      <div class="about-img-box">
+        <img src="images/campus/campus-building.jpg" alt="College Campus" class="about-img" />
+      </div>
+    </div>
+    <div class="about-text-box">
+      <span class="sub-tag">WELCOME TO APEX COLLEGE</span>
+      <h2>Inspiring Academic Growth & Research Innovation</h2>
+      <p>
+        Established in 1975, Apex College has grown into a premier seat of learning in the region. We offer
+        undergraduate and postgraduate courses across Arts, Science, and Commerce streams with modern curricula designed
+        for modern industry requirements.
+      </p>
+      <ul class="about-points">
+        <li><i class="bi bi-check-circle-fill"></i> State-of-the-art Laboratories & Smart Classrooms</li>
+        <li><i class="bi bi-check-circle-fill"></i> Dedicated Career Incubation Cell & Campus Placements</li>
+        <li><i class="bi bi-check-circle-fill"></i> Rich Sports Infrastructure & Extracurricular Clubs</li>
+      </ul>
+      <a routerLink="/about">
+        <app-button variant="secondary" size="md">
+          Learn More About Us <i class="bi bi-arrow-right"></i>
+        </app-button>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Featured Departments Section -->
+<section class="departments-preview-section section-padding bg-light">
+  <div class="container">
+    <app-section-title badge="ACADEMICS" title="Our Featured Departments"
+      subtitle="Explore specialized degree programs tailored to empower your career ambitions.">
+    </app-section-title>
+    <div class="departments-grid">
+      @for (dept of featuredDepartments; track dept.id) {
+      <app-card [hoverable]="true">
+        <div card-header class="card-dept-header">
+          <span class="dept-category-badge" [class]="'cat-' + dept.category.toLowerCase()">{{ dept.category }}</span>
+          <span class="dept-code">{{ dept.code }}</span>
+        </div>
+        <h3 class="dept-title">{{ dept.name }}</h3>
+        <p class="dept-desc">{{ dept.shortDescription }}</p>
+        <div class="dept-meta">
+          <span><i class="bi bi-clock"></i> {{ dept.duration }}</span>
+          <span><i class="bi bi-people"></i> {{ dept.facultyCount }} Faculty</span>
+        </div>
+        <div card-footer class="card-dept-footer">
+          <a [routerLink]="['/departments', dept.id]" class="w-full">
+            <app-button variant="outline" size="sm" [fullWidth]="true">
+              Explore Department <i class="bi bi-arrow-right-short"></i>
+            </app-button>
+          </a>
+        </div>
+      </app-card>
+      }
+    </div>
+    <div class="text-center mt-4">
+      <a routerLink="/departments">
+        <app-button variant="primary" size="lg">
+          View All Departments <i class="bi bi-grid-3x3-gap"></i>
+        </app-button>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Gallery Preview Section -->
+<section class="gallery-preview-section section-padding">
+  <div class="container">
+    <app-section-title badge="CAMPUS LIFE" title="Campus Life & Facilities Gallery"
+      subtitle="Take a visual tour of our modern laboratories, libraries, sports grounds, and annual events.">
+    </app-section-title>
+    <div class="gallery-grid">
+      @for (g of gallery(); track g.id) {
+        <div class="gallery-item-card">
+          <img [src]="g.imageUrl" [alt]="g.title" class="gallery-img" />
+          <div class="gallery-caption">
+            <span class="gallery-cat">{{ g.category }}</span>
+            <h4 class="gallery-title">{{ g.title }}</h4>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+<!-- Testimonials Section -->
+<section class="testimonials-section section-padding bg-light">
+  <div class="container">
+    <app-section-title badge="TESTIMONIALS" title="What Our Alumni Say"
+      subtitle="Hear from our former students who are excelling in global tech companies and research institutes.">
+    </app-section-title>
+    <div class="testimonials-grid">
+      @for (item of testimonials(); track item.id) {
+      <div class="testimonial-card">
+        <div class="rating-stars">
+          @for (star of [1,2,3,4,5]; track star) {
+          <i class="bi bi-star-fill text-amber"></i>
+          }
+        </div>
+        <p class="quote-text">"{{ item.quote }}"</p>
+        <div class="author-box">
+          <img [src]="item.avatar" [alt]="item.name" class="author-avatar-img" />
+          <div class="author-details">
+            <h4 class="author-name">{{ item.name }}</h4>
+            <p class="author-role">{{ item.role }}</p>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>
