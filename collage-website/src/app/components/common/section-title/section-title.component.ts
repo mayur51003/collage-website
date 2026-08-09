@@ -9,7 +9,7 @@ import { Component, input } from '@angular/core';
       }
       <h2 class="main-heading">{{ title() }}</h2>
       @if (subtitle()) {
-        <p class="sub-heading">{{ subtitle() }}</p>
+        <p class="sub-heading" [class.mx-auto]="align() === 'center'">{{ subtitle() }}</p>
       }
       <div class="title-line" [class.mx-auto]="align() === 'center'"></div>
     </div>
@@ -48,6 +48,11 @@ import { Component, input } from '@angular/core';
       color: #64748b;
       margin: 0 0 1rem 0;
       max-width: 650px;
+
+      &.mx-auto {
+        margin-left: auto;
+        margin-right: auto;
+      }
     }
 
     .title-line {
