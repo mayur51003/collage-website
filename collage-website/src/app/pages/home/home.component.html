@@ -33,17 +33,17 @@
     </div>
     <div class="stat-card">
       <div class="stat-icon"><i class="bi bi-people"></i></div>
-      <div class="stat-number">{{ stats.totalStudents }}+</div>
+      <div class="stat-number">{{ stats().totalStudents }}+</div>
       <div class="stat-label">Active Students</div>
     </div>
     <div class="stat-card">
       <div class="stat-icon"><i class="bi bi-person-badge"></i></div>
-      <div class="stat-number">{{ stats.facultyCount }}+</div>
+      <div class="stat-number">{{ stats().facultyCount }}+</div>
       <div class="stat-label">Expert Faculty</div>
     </div>
     <div class="stat-card">
       <div class="stat-icon"><i class="bi bi-trophy"></i></div>
-      <div class="stat-number">{{ stats.placementRate }}</div>
+      <div class="stat-number">{{ stats().placementRate }}</div>
       <div class="stat-label">Placement Record</div>
     </div>
   </div>
@@ -85,7 +85,7 @@
       subtitle="Explore specialized degree programs tailored to empower your career ambitions.">
     </app-section-title>
     <div class="departments-grid">
-      @for (dept of featuredDepartments; track dept.id) {
+      @for (dept of featuredDepartments(); track dept.id) {
       <app-card [hoverable]="true">
         <div card-header class="card-dept-header">
           <span class="dept-category-badge" [class]="'cat-' + dept.category.toLowerCase()">{{ dept.category }}</span>

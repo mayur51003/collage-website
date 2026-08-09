@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { CollegeDataService } from '../../services/college-data.service';
 import { RouterLink } from '@angular/router';
 import { SectionTitle } from '../../components/common/section-title/section-title.component';
@@ -13,8 +13,8 @@ import { Button } from '../../components/common/button/button.component';
 })
 export class Home {
   private dataService = inject(CollegeDataService);
-  stats = this.dataService.getCollegeStats();
-  featuredDepartments = this.dataService.departments().slice(0, 3);
+  stats = computed(() => this.dataService.getCollegeStats());
+  featuredDepartments = computed(() => this.dataService.departments().slice(0, 3));
   testimonials = this.dataService.testimonials;
   gallery = this.dataService.gallery;
 }
