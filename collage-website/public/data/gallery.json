@@ -1,0 +1,38 @@
+[
+  {
+    "id": "g1",
+    "title": "Main Academic Campus Building",
+    "category": "Campus",
+    "imageUrl": "images/gallery/campus-building.jpg"
+  },
+  {
+    "id": "g2",
+    "title": "High-Tech Computer Science Lab",
+    "category": "Facilities",
+    "imageUrl": "images/gallery/computer-lab.jpg"
+  },
+  {
+    "id": "g3",
+    "title": "Annual Cultural Festival",
+    "category": "Events",
+    "imageUrl": "images/gallery/cultural-festival.jpg"
+  },
+  {
+    "id": "g4",
+    "title": "Central Research Library",
+    "category": "Facilities",
+    "imageUrl": "images/gallery/library.jpg"
+  },
+  {
+    "id": "g5",
+    "title": "Advanced Chemistry & Physics Lab",
+    "category": "Labs",
+    "imageUrl": "images/gallery/chemistry-lab.jpg"
+  },
+  {
+    "id": "g6",
+    "title": "Inter-College Sports Arena",
+    "category": "Sports",
+    "imageUrl": "images/gallery/sports-arena.jpg"
+  }
+]

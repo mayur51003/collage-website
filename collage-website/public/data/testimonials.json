@@ -1,0 +1,29 @@
+[
+  {
+    "id": "t1",
+    "name": "Aarav Sharma",
+    "role": "Software Engineer at Google (Alumni 2023)",
+    "department": "Computer Science",
+    "quote": "The practical approach to coding and software labs at our college gave me a strong foundation to crack top tech interviews.",
+    "avatar": "images/testimonials/avatar-1.jpg",
+    "rating": 5
+  },
+  {
+    "id": "t2",
+    "name": "Sneha Patel",
+    "role": "Financial Analyst at Deloitte (Alumni 2022)",
+    "department": "Commerce",
+    "quote": "The Mock Trading floor and CA prep support offered by the Commerce faculty helped me secure campus placement effortlessly.",
+    "avatar": "images/testimonials/avatar-2.jpg",
+    "rating": 5
+  },
+  {
+    "id": "t3",
+    "name": "Rohan Gupta",
+    "role": "Research Scholar at TIFR (Alumni 2024)",
+    "department": "Physics",
+    "quote": "State-of-the-art optics labs and guidance from Dr. Sen inspired my passion for astrophysics research.",
+    "avatar": "images/testimonials/avatar-3.jpg",
+    "rating": 5
+  }
+]

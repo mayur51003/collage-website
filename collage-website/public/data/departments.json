@@ -1,0 +1,381 @@
+[
+  {
+    "id": "cs",
+    "name": "Computer Science",
+    "code": "CS",
+    "category": "Science",
+    "shortDescription": "Cutting-edge education in software development, AI, data science, and cloud technologies.",
+    "description": "The Department of Computer Science offers comprehensive programs focused on modern software design, algorithms, web technologies, machine learning, and cybersecurity. Students gain practical experience through state-of-the-art labs and industry projects.",
+    "icon": "code",
+    "image": "images/departments/computer-science.jpg",
+    "headOfDepartment": "Dr. Rajesh Sharma",
+    "duration": "3 Years (B.Sc) / 2 Years (M.Sc)",
+    "facultyCount": 14,
+    "studentCount": 420,
+    "establishedYear": 2002,
+    "courses": [
+      {
+        "id": "cs-bsc",
+        "name": "B.Sc. in Computer Science",
+        "code": "BSC-CS",
+        "duration": "3 Years",
+        "description": "Core computer science principles, programming in C++/Java/Python, web frameworks, and database design."
+      },
+      {
+        "id": "cs-msc",
+        "name": "M.Sc. in Computer Science",
+        "code": "MSC-CS",
+        "duration": "2 Years",
+        "description": "Advanced AI/ML concepts, distributed systems, cloud computing, and thesis research work."
+      },
+      {
+        "id": "cs-bca",
+        "name": "Bachelor of Computer Applications (BCA)",
+        "code": "BCA",
+        "duration": "3 Years",
+        "description": "Application development, software engineering methodologies, UI/UX design, and IT project management."
+      }
+    ],
+    "facilities": [
+      "Advanced AI & Robotics Lab",
+      "High-Speed Cloud Computing Center",
+      "Software Incubation Cell",
+      "IoT Development Hardware Lab"
+    ]
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "code": "PHY",
+    "category": "Science",
+    "shortDescription": "Explore fundamental laws of the universe, quantum mechanics, and applied astrophysics.",
+    "description": "The Department of Physics fosters analytical thinking and scientific research. Our labs are equipped with advanced optical instruments, spectroscopy tools, and computational physics workstations.",
+    "icon": "atom",
+    "image": "images/departments/mathematics.jpg",
+    "headOfDepartment": "Dr. Ananya Sen",
+    "duration": "3 Years (B.Sc) / 2 Years (M.Sc)",
+    "facultyCount": 9,
+    "studentCount": 260,
+    "establishedYear": 1985,
+    "courses": [
+      {
+        "id": "phy-bsc",
+        "name": "B.Sc. in Physics",
+        "code": "BSC-PHY",
+        "duration": "3 Years",
+        "description": "Classical mechanics, electromagnetism, thermodynamics, quantum physics, and optics."
+      },
+      {
+        "id": "phy-msc",
+        "name": "M.Sc. in Applied Physics",
+        "code": "MSC-PHY",
+        "duration": "2 Years",
+        "description": "Condensed matter physics, nuclear research methods, materials science, and astrophysics."
+      }
+    ],
+    "facilities": [
+      "Laser & Fiber Optics Lab",
+      "Darkroom for Spectrometry",
+      "Astronomy Observatory Telescope",
+      "Computational Physics Lab"
+    ]
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "code": "CHEM",
+    "category": "Science",
+    "shortDescription": "In-depth research in organic synthesis, analytical chemistry, and green energy materials.",
+    "description": "Offering hands-on laboratory experience, the Chemistry department focuses on chemical analysis, pharmaceutical compounds, industrial chemistry, and environmental sustainability.",
+    "icon": "flask",
+    "image": "images/departments/chemistry.jpg",
+    "headOfDepartment": "Dr. Vikramaditya Joshi",
+    "duration": "3 Years (B.Sc) / 2 Years (M.Sc)",
+    "facultyCount": 11,
+    "studentCount": 310,
+    "establishedYear": 1988,
+    "courses": [
+      {
+        "id": "chem-bsc",
+        "name": "B.Sc. in Chemistry",
+        "code": "BSC-CHEM",
+        "duration": "3 Years",
+        "description": "Organic, inorganic, physical, and analytical chemistry techniques with wet-lab experiments."
+      },
+      {
+        "id": "chem-msc",
+        "name": "M.Sc. in Organic Chemistry",
+        "code": "MSC-CHEM",
+        "duration": "2 Years",
+        "description": "Advanced drug design, reaction mechanisms, spectral interpretation (NMR, IR, UV), and industrial synthesis."
+      }
+    ],
+    "facilities": [
+      "Analytical Instrumentation Room (HPLC, UV-Vis)",
+      "Organic Synthesis Wet Labs",
+      "Chemical Safety & Storage Facility",
+      "Environmental Testing Cell"
+    ]
+  },
+  {
+    "id": "math",
+    "name": "Mathematics",
+    "code": "MATH",
+    "category": "Science",
+    "shortDescription": "Master abstract algebra, quantitative statistics, financial modeling, and applied mathematics.",
+    "description": "The Mathematics Department bridges theoretical logic with real-world quantitative analysis, preparing students for careers in data science, actuarial science, financial analytics, and academic research.",
+    "icon": "calculator",
+    "image": "images/departments/physics.jpg",
+    "headOfDepartment": "Dr. Sunita Deshmukh",
+    "duration": "3 Years (B.Sc) / 2 Years (M.Sc)",
+    "facultyCount": 8,
+    "studentCount": 220,
+    "establishedYear": 1980,
+    "courses": [
+      {
+        "id": "math-bsc",
+        "name": "B.Sc. in Mathematics",
+        "code": "BSC-MATH",
+        "duration": "3 Years",
+        "description": "Calculus, linear algebra, differential equations, real analysis, and discrete mathematics."
+      },
+      {
+        "id": "math-msc",
+        "name": "M.Sc. in Applied Mathematics & Statistics",
+        "code": "MSC-MATH",
+        "duration": "2 Years",
+        "description": "Stochastic processes, numerical analysis, optimization methods, and statistical computing with R/Python."
+      }
+    ],
+    "facilities": [
+      "Statistical Software Lab (MATLAB, R, Mathematica)",
+      "Research Seminar Library",
+      "Mathematical Modeling Lab"
+    ]
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce & Corporate Accounting",
+    "code": "COMM",
+    "category": "Commerce",
+    "shortDescription": "Pioneering business acumen, corporate accounting, fintech, taxation, and international trade.",
+    "description": "Designed for future entrepreneurs and finance leaders, the Commerce department delivers deep training in financial reporting, corporate governance, auditing, banking, and strategic management.",
+    "icon": "briefcase",
+    "image": "images/departments/commerce.jpg",
+    "headOfDepartment": "Prof. Ramesh Kulkarni",
+    "duration": "3 Years (B.Com) / 2 Years (M.Com)",
+    "facultyCount": 16,
+    "studentCount": 580,
+    "establishedYear": 1978,
+    "courses": [
+      {
+        "id": "comm-bcom",
+        "name": "Bachelor of Commerce (B.Com)",
+        "code": "BCOM",
+        "duration": "3 Years",
+        "description": "Financial accounting, corporate law, business economics, income tax regulations, and auditing."
+      },
+      {
+        "id": "comm-mcom",
+        "name": "Master of Commerce (M.Com)",
+        "code": "MCOM",
+        "duration": "2 Years",
+        "description": "Advanced financial management, security analysis, international business economics, and corporate tax planning."
+      },
+      {
+        "id": "comm-baf",
+        "name": "B.Com in Accounting & Finance",
+        "code": "BAF",
+        "duration": "3 Years",
+        "description": "Specialized training for CA/CS aspirants, portfolio management, cost accounting, and GST accounting."
+      }
+    ],
+    "facilities": [
+      "Mock Stock Trading Floor",
+      "Fintech & Tally Certification Lab",
+      "Entrepreneurship Development Cell (EDC)",
+      "Corporate Seminar Hall"
+    ]
+  },
+  {
+    "id": "bba",
+    "name": "Business Administration & Entrepreneurship",
+    "code": "BBA",
+    "category": "Commerce",
+    "shortDescription": "Master corporate leadership, venture incubation, brand strategy, and executive management.",
+    "description": "The Department of Business Administration trains future CEOs, venture founders, and corporate strategists in organization design, consumer marketing, HR analytics, and venture capital funding.",
+    "icon": "building-gear",
+    "image": "images/departments/bba.jpg",
+    "headOfDepartment": "Dr. Kavita Singhania",
+    "duration": "3 Years (BBA) / 2 Years (MBA)",
+    "facultyCount": 12,
+    "studentCount": 390,
+    "establishedYear": 2005,
+    "courses": [
+      {
+        "id": "bba-gen",
+        "name": "Bachelor of Business Administration (BBA)",
+        "code": "BBA",
+        "duration": "3 Years",
+        "description": "Principles of management, marketing strategy, organizational behavior, managerial economics, and supply chain."
+      },
+      {
+        "id": "bba-mba",
+        "name": "Master of Business Administration (MBA)",
+        "code": "MBA",
+        "duration": "2 Years",
+        "description": "Strategic leadership, venture capital, global marketing analytics, and corporate case studies."
+      }
+    ],
+    "facilities": [
+      "Venture Capital & Startup Incubation Cell",
+      "Brand Management Case Study Studio",
+      "Corporate Boardroom Simulation Lab"
+    ]
+  },
+  {
+    "id": "fintech",
+    "name": "Banking, Finance & Fintech Analytics",
+    "code": "FIN",
+    "category": "Commerce",
+    "shortDescription": "Specialized education in algorithmic trading, investment banking, risk management, and fintech.",
+    "description": "Providing direct hands-on exposure to stock exchange mechanics, algorithmic trading software, credit risk modeling, and international financial reporting standards (IFRS).",
+    "icon": "currency-exchange",
+    "image": "images/departments/economics.jpg",
+    "headOfDepartment": "Prof. Alok Verma",
+    "duration": "3 Years (BBI) / 2 Years (M.Sc Finance)",
+    "facultyCount": 9,
+    "studentCount": 290,
+    "establishedYear": 2012,
+    "courses": [
+      {
+        "id": "fin-bbi",
+        "name": "B.Com in Banking & Insurance (BBI)",
+        "code": "BBI",
+        "duration": "3 Years",
+        "description": "Commercial banking operations, risk underwriting, financial derivatives, and insurance law."
+      },
+      {
+        "id": "fin-msc",
+        "name": "M.Sc. in Financial Technology & Analytics",
+        "code": "MSC-FIN",
+        "duration": "2 Years",
+        "description": "Blockchain finance, Python for quantitative finance, credit risk modeling, and algorithmic trading."
+      }
+    ],
+    "facilities": [
+      "Live Bloomberg Terminal Station",
+      "Algorithmic Stock Trading Lab",
+      "Financial Modeling Workstation"
+    ]
+  },
+  {
+    "id": "english",
+    "name": "English & Literature",
+    "code": "ENG",
+    "category": "Arts",
+    "shortDescription": "Explore world literature, critical theory, creative writing, and digital media communication.",
+    "description": "The Department of English develops exceptional communication skills, critical analytical thinking, and literary appreciation, preparing students for journalism, publishing, content strategy, and civil services.",
+    "icon": "book",
+    "image": "images/departments/english.jpg",
+    "headOfDepartment": "Dr. Meera Nair",
+    "duration": "3 Years (B.A) / 2 Years (M.A)",
+    "facultyCount": 7,
+    "studentCount": 190,
+    "establishedYear": 1975,
+    "courses": [
+      {
+        "id": "eng-ba",
+        "name": "B.A. in English Literature",
+        "code": "BA-ENG",
+        "duration": "3 Years",
+        "description": "British, American, and Indian English literature, linguistics, drama, poetry, and literary criticism."
+      },
+      {
+        "id": "eng-ma",
+        "name": "M.A. in English & Cultural Studies",
+        "code": "MA-ENG",
+        "duration": "2 Years",
+        "description": "Post-colonial studies, film theory, digital humanities, creative writing, and comparative literature."
+      }
+    ],
+    "facilities": [
+      "Language Communication Lab",
+      "Audio-Visual Screening Room",
+      "Creative Writing Workshop Studio",
+      "Departmental Literary Library"
+    ]
+  },
+  {
+    "id": "econ",
+    "name": "Economics & Social Sciences",
+    "code": "ECON",
+    "category": "Arts",
+    "shortDescription": "Analyze macroeconomic policies, financial systems, public policy, and global development.",
+    "description": "The Department of Economics equips students with deep analytical modeling, econometrics, and policy analysis skills required for careers in banking, civil services, consulting, and economic policy institutes.",
+    "icon": "graph-up",
+    "image": "images/departments/hindi.jpg",
+    "headOfDepartment": "Dr. Sanjay Ranade",
+    "duration": "3 Years (B.A) / 2 Years (M.A)",
+    "facultyCount": 10,
+    "studentCount": 340,
+    "establishedYear": 1982,
+    "courses": [
+      {
+        "id": "econ-ba",
+        "name": "B.A. in Economics",
+        "code": "BA-ECON",
+        "duration": "3 Years",
+        "description": "Microeconomics, macroeconomics, Indian economy, public finance, and statistics."
+      },
+      {
+        "id": "econ-ma",
+        "name": "M.A. in Applied Economics",
+        "code": "MA-ECON",
+        "duration": "2 Years",
+        "description": "Advanced econometrics, international trade, monetary economics, and policy evaluation."
+      }
+    ],
+    "facilities": [
+      "Economic Data Analytics Lab",
+      "Policy & Debating Seminar Room",
+      "Financial Econometrics Workstation"
+    ]
+  },
+  {
+    "id": "psychology",
+    "name": "Psychology & Humanities",
+    "code": "PSY",
+    "category": "Arts",
+    "shortDescription": "Study human behavior, cognitive neuroscience, counseling techniques, and organizational psychology.",
+    "description": "The Department of Psychology provides theoretical grounding and clinical observation facilities, preparing students for mental health counseling, HR leadership, market research, and academic research.",
+    "icon": "heart-pulse",
+    "image": "images/departments/psychology.jpg",
+    "headOfDepartment": "Prof. Archana Rao",
+    "duration": "3 Years (B.A) / 2 Years (M.A)",
+    "facultyCount": 8,
+    "studentCount": 280,
+    "establishedYear": 1995,
+    "courses": [
+      {
+        "id": "psy-ba",
+        "name": "B.A. in Psychology",
+        "code": "BA-PSY",
+        "duration": "3 Years",
+        "description": "General psychology, developmental stages, social psychology, and psychological testing."
+      },
+      {
+        "id": "psy-ma",
+        "name": "M.A. in Clinical & Counseling Psychology",
+        "code": "MA-PSY",
+        "duration": "2 Years",
+        "description": "Psychopathology, psychotherapeutic interventions, neuropsychology, and clinical field internships."
+      }
+    ],
+    "facilities": [
+      "Behavioral Observation & Psychometrics Lab",
+      "Counseling Therapy Simulation Room",
+      "Cognitive Assessment Workstation"
+    ]
+  }
+]

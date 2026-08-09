@@ -1,0 +1,26 @@
+[
+  {
+    "id": "faq-1",
+    "category": "Admission",
+    "question": "What is the eligibility criteria for undergraduate degree programs?",
+    "answer": "Candidates must have passed 10+2 (Higher Secondary) from a recognized board with minimum 50% aggregate marks in the relevant stream (Science, Commerce, or Arts)."
+  },
+  {
+    "id": "faq-2",
+    "category": "Admission",
+    "question": "How can I submit an online admission inquiry?",
+    "answer": "Navigate to our Contact/Admission page, fill out the inquiry form with your contact details and desired course, and our admissions team will contact you within 24 hours."
+  },
+  {
+    "id": "faq-3",
+    "category": "Academics",
+    "question": "Are there scholarship programs available for merit students?",
+    "answer": "Yes! We offer state and college merit scholarships covering up to 100% tuition fees for top academic performers and sports medalists."
+  },
+  {
+    "id": "faq-4",
+    "category": "Campus",
+    "question": "Does the college provide hostel facilities for outstation students?",
+    "answer": "Yes, we provide separate, fully secured boys and girls hostels on campus with Wi-Fi, mess, gym, and 24/7 security."
+  }
+]

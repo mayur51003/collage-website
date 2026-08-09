@@ -1,0 +1,169 @@
+[
+  {
+    "id": "f-cs-1",
+    "name": "Dr. Rajesh Sharma",
+    "designation": "Professor & Head of Department",
+    "departmentId": "cs",
+    "departmentName": "Computer Science",
+    "qualification": "Ph.D. in Computer Science (IIT Bombay)",
+    "experienceYears": 18,
+    "specialization": "Artificial Intelligence & Machine Learning",
+    "image": "images/faculty/faculty-1.jpg",
+    "socials": {
+      "email": "rajesh.sharma@college.edu",
+      "linkedin": "https://linkedin.com/in/rajesh-sharma-cs",
+      "researchGate": "https://researchgate.net/profile/Rajesh-Sharma"
+    }
+  },
+  {
+    "id": "f-cs-2",
+    "name": "Prof. Priya Mehta",
+    "designation": "Assistant Professor",
+    "departmentId": "cs",
+    "departmentName": "Computer Science",
+    "qualification": "M.Tech in Software Engineering (BITS Pilani)",
+    "experienceYears": 9,
+    "specialization": "Full-Stack Web Development & Cloud Architecture",
+    "image": "images/faculty/faculty-2.jpg",
+    "socials": {
+      "email": "priya.mehta@college.edu",
+      "linkedin": "https://linkedin.com/in/priya-mehta-dev",
+      "twitter": "https://twitter.com/priyamehta_tech"
+    }
+  },
+  {
+    "id": "f-phy-1",
+    "name": "Dr. Ananya Sen",
+    "designation": "Associate Professor & HoD",
+    "departmentId": "physics",
+    "departmentName": "Physics",
+    "qualification": "Ph.D. in Astrophysics (TIFR)",
+    "experienceYears": 15,
+    "specialization": "Quantum Mechanics & Stellar Astrophysics",
+    "image": "images/faculty/faculty-3.jpg",
+    "socials": {
+      "email": "ananya.sen@college.edu",
+      "researchGate": "https://researchgate.net/profile/Ananya-Sen"
+    }
+  },
+  {
+    "id": "f-chem-1",
+    "name": "Dr. Vikramaditya Joshi",
+    "designation": "Professor & HoD",
+    "departmentId": "chemistry",
+    "departmentName": "Chemistry",
+    "qualification": "Ph.D. in Organic Synthesis (IISc Bangalore)",
+    "experienceYears": 20,
+    "specialization": "Green Chemistry & Medicinal Synthesis",
+    "image": "images/faculty/faculty-4.jpg",
+    "socials": {
+      "email": "vikram.joshi@college.edu",
+      "linkedin": "https://linkedin.com/in/dr-vikram-joshi"
+    }
+  },
+  {
+    "id": "f-math-1",
+    "name": "Dr. Sunita Deshmukh",
+    "designation": "Associate Professor & HoD",
+    "departmentId": "math",
+    "departmentName": "Mathematics",
+    "qualification": "Ph.D. in Applied Mathematics (Delhi University)",
+    "experienceYears": 14,
+    "specialization": "Stochastic Modeling & Financial Optimization",
+    "image": "images/faculty/faculty-5.jpg",
+    "socials": {
+      "email": "sunita.deshmukh@college.edu",
+      "linkedin": "https://linkedin.com/in/sunita-deshmukh-math"
+    }
+  },
+  {
+    "id": "f-comm-1",
+    "name": "Prof. Ramesh Kulkarni",
+    "designation": "Senior Professor & HoD",
+    "departmentId": "commerce",
+    "departmentName": "Commerce & Management",
+    "qualification": "M.Com, FCA (Chartered Accountant), Ph.D.",
+    "experienceYears": 22,
+    "specialization": "Corporate Governance & International Tax",
+    "image": "images/faculty/faculty-6.jpg",
+    "socials": {
+      "email": "ramesh.kulkarni@college.edu",
+      "linkedin": "https://linkedin.com/in/ramesh-kulkarni-ca"
+    }
+  },
+  {
+    "id": "f-comm-2",
+    "name": "Dr. Kavita Singhania",
+    "designation": "Associate Professor",
+    "departmentId": "commerce",
+    "departmentName": "Commerce & Management",
+    "qualification": "Ph.D. in Financial Management (IIM Ahmedabad)",
+    "experienceYears": 16,
+    "specialization": "Investment Banking & Portfolio Risk Analysis",
+    "image": "images/faculty/faculty-7.jpg",
+    "socials": {
+      "email": "kavita.singhania@college.edu",
+      "linkedin": "https://linkedin.com/in/dr-kavita-singhania"
+    }
+  },
+  {
+    "id": "f-comm-3",
+    "name": "Prof. Alok Verma",
+    "designation": "Assistant Professor",
+    "departmentId": "commerce",
+    "departmentName": "Commerce & Management",
+    "qualification": "M.Com, ACS (Company Secretary)",
+    "experienceYears": 8,
+    "specialization": "Fintech Analytics, GST & Corporate Law",
+    "image": "images/faculty/faculty-8.jpg",
+    "socials": {
+      "email": "alok.verma@college.edu",
+      "linkedin": "https://linkedin.com/in/alok-verma-fintech"
+    }
+  },
+  {
+    "id": "f-eng-1",
+    "name": "Dr. Meera Nair",
+    "designation": "Associate Professor & HoD",
+    "departmentId": "english",
+    "departmentName": "English & Literature",
+    "qualification": "Ph.D. in English Literature (JNU New Delhi)",
+    "experienceYears": 16,
+    "specialization": "Post-Colonial Literature & Cultural Studies",
+    "image": "images/faculty/faculty-9.jpg",
+    "socials": {
+      "email": "meera.nair@college.edu",
+      "twitter": "https://twitter.com/meera_lit"
+    }
+  },
+  {
+    "id": "f-arts-1",
+    "name": "Dr. Sanjay Ranade",
+    "designation": "Professor & Head of Department",
+    "departmentId": "econ",
+    "departmentName": "Economics & Social Sciences",
+    "qualification": "Ph.D. in Development Economics (LSE London)",
+    "experienceYears": 19,
+    "specialization": "Macroeconomic Policy & Behavioral Economics",
+    "image": "images/faculty/faculty-10.jpg",
+    "socials": {
+      "email": "sanjay.ranade@college.edu",
+      "linkedin": "https://linkedin.com/in/dr-sanjay-ranade"
+    }
+  },
+  {
+    "id": "f-arts-2",
+    "name": "Prof. Archana Rao",
+    "designation": "Assistant Professor",
+    "departmentId": "psychology",
+    "departmentName": "Psychology & Humanities",
+    "qualification": "M.A., M.Phil in Clinical Psychology (NIMHANS)",
+    "experienceYears": 11,
+    "specialization": "Cognitive Psychology & Counseling Therapeutics",
+    "image": "images/faculty/faculty-11.jpg",
+    "socials": {
+      "email": "archana.rao@college.edu",
+      "researchGate": "https://researchgate.net/profile/Archana-Rao"
+    }
+  }
+]
