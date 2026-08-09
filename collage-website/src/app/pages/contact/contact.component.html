@@ -31,40 +31,25 @@
         </div>
         <!-- Course Selection Row -->
         <div class="form-row">
-          <div class="custom-select-group">
-            <label for="courseSelect" class="select-label">
-              Course Interested <span class="req">*</span>
-            </label>
-            <select id="courseSelect" formControlName="courseInterested" class="select-control"
-              [class.is-invalid]="isFieldInvalid('courseInterested')">
-              <option value="">-- Select Program --</option>
-              @for (dept of departments(); track dept.id) {
-              <optgroup [label]="dept.name + ' (' + dept.category + ')'">
-                @for (c of dept.courses; track c.id) {
-                <option [value]="c.name">{{ c.name }} ({{ c.code }})</option>
-                }
-              </optgroup>
-              }
-            </select>
-            @if (isFieldInvalid('courseInterested')) {
-            <span class="error-text">Please select a course program</span>
-            }
-          </div>
-          <div class="custom-select-group">
-            <label for="categorySelect" class="select-label">
-              Stream Category <span class="req">*</span>
-            </label>
-            <select id="categorySelect" formControlName="category" class="select-control"
-              [class.is-invalid]="isFieldInvalid('category')">
-              <option value="">-- Select Stream --</option>
-              <option value="Science">Science</option>
-              <option value="Commerce">Commerce</option>
-              <option value="Arts">Arts</option>
-            </select>
-            @if (isFieldInvalid('category')) {
-            <span class="error-text">Please select a stream category</span>
-            }
-          </div>
+          <app-select
+            id="courseSelect"
+            label="Course Interested"
+            placeholder="-- Select Program --"
+            [required]="true"
+            formControlName="courseInterested"
+            [options]="courseOptions()"
+            [errorMessage]="isFieldInvalid('courseInterested') ? 'Please select a course program' : null">
+          </app-select>
+
+          <app-select
+            id="categorySelect"
+            label="Stream Category"
+            placeholder="-- Select Stream --"
+            [required]="true"
+            formControlName="category"
+            [options]="categoryOptions"
+            [errorMessage]="isFieldInvalid('category') ? 'Please select a stream category' : null">
+          </app-select>
         </div>
         <!-- Address -->
         <app-input label="Residential Address" placeholder="Enter your street, city, and pincode..." [required]="true"
@@ -87,7 +72,7 @@
     <div class="info-sidebar">
       <div class="sidebar-card">
         <h3><i class="bi bi-buildings"></i> Campus Location</h3>
-        <p><i class="bi bi-geo-alt-fill text-blue"></i> Apex Campus, University Road, Academic Zone, City - 400001</p>
+        <p><i class="bi bi-geo-alt-fill text-blue"></i> Apex Campus, Nagpur, Maharashtra - 440001</p>
         <p><i class="bi bi-telephone-fill text-blue"></i> Admission Desk: +91 98765 43210</p>
         <p><i class="bi bi-envelope-fill text-blue"></i> admissions&#64;apexcollege.edu.in</p>
         <p><i class="bi bi-clock-fill text-blue"></i> Mon - Sat: 9:00 AM - 5:00 PM</p>
@@ -97,7 +82,7 @@
         <h3><i class="bi bi-map"></i> Campus Map</h3>
         <div class="map-wrapper">
           <iframe title="Apex College Location Map"
-            src="https://maps.google.com/maps?q=University+Road+Mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%"
+            src="https://maps.google.com/maps?q=21.2034714,79.0958263&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%"
             height="220" style="border:0;" allowfullscreen="" loading="lazy">
           </iframe>
         </div>
@@ -108,7 +93,9 @@
 <!-- FAQ Accordion Section -->
 <section class="section-padding bg-light">
   <div class="container">
-    <app-section-title badge="HELP & FAQ" title="Frequently Asked Questions"></app-section-title>
+    <app-section-title badge="HELP & FAQ" title="Frequently Asked Questions"
+      subtitle="Find quick answers to common queries regarding admissions, eligibility, fee structure, and campus facilities.">
+    </app-section-title>
     <div class="faq-container">
       <app-accordion [items]="faqs()"></app-accordion>
     </div>

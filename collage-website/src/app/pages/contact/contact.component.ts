@@ -1,16 +1,17 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { SectionTitle } from '../../components/common/section-title/section-title.component';
 import { Input } from '../../components/common/input/input.component';
 import { Button } from '../../components/common/button/button.component';
 import { Accordion } from '../../components/common/accordion/accordion.component';
 import { Modal } from '../../components/common/modal/modal.component';
+import { Select, SelectOption } from '../../components/common/select/select.component';
 import { CollegeDataService } from '../../services/college-data.service';
 import { AdmissionService } from '../../services/admission.service';
 
 @Component({
   selector: 'app-contact',
-  imports: [ReactiveFormsModule, SectionTitle, Input, Button, Accordion, Modal],
+  imports: [ReactiveFormsModule, SectionTitle, Input, Button, Accordion, Modal, Select],
   templateUrl: './contact.component.html',
   styleUrl: './contact.component.scss',
 })
@@ -22,6 +23,26 @@ export class Contact {
   faqs = this.dataService.faqs;
   submissionState = this.admissionService.submissionState;
   randomRef = Math.floor(100000 + Math.random() * 900000);
+
+  courseOptions = computed<SelectOption[]>(() => {
+    const opts: SelectOption[] = [];
+    for (const dept of this.departments()) {
+      for (const c of dept.courses) {
+        opts.push({
+          value: c.name,
+          label: c.name,
+          group: dept.name
+        });
+      }
+    }
+    return opts;
+  });
+
+  categoryOptions: SelectOption[] = [
+    { value: 'Science', label: 'Science' },
+    { value: 'Commerce', label: 'Commerce' },
+    { value: 'Arts', label: 'Arts' },
+  ];
   // Reactive Form Definition
   admissionForm = this.fb.group({
     fullName: ['', [Validators.required, Validators.minLength(3)]],
