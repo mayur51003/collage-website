@@ -1,0 +1,53 @@
+<header class="navbar-header">
+  <nav class="main-nav container">
+    <a routerLink="/" class="brand-logo">
+      <div class="logo-emblem">
+        <i class="bi bi-bank2"></i>
+      </div>
+      <div class="brand-text">
+        <span class="college-name">APEX COLLEGE</span>
+        <span class="college-sub">Arts, Science & Commerce</span>
+      </div>
+    </a>
+    <!-- Desktop Nav Links -->
+    <ul class="nav-menu">
+      <li>
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+      </li>
+      <li>
+        <a routerLink="/about" routerLinkActive="active">About Us</a>
+      </li>
+      <li>
+        <a routerLink="/departments" routerLinkActive="active">Departments</a>
+      </li>
+      <li>
+        <a routerLink="/faculty" routerLinkActive="active">Faculty</a>
+      </li>
+      <li>
+        <a routerLink="/contact" routerLinkActive="active">Contact & Admission</a>
+      </li>
+    </ul>
+    <div class="nav-actions">
+      <a routerLink="/contact" class="apply-btn">
+        Apply Now <i class="bi bi-arrow-right-short"></i>
+      </a>
+      <button class="mobile-toggle" (click)="toggleMobileMenu()" aria-label="Toggle Navigation">
+        <i class="bi" [class.bi-list]="!isMobileMenuOpen()" [class.bi-x-lg]="isMobileMenuOpen()"></i>
+      </button>
+    </div>
+  </nav>
+  <!-- Mobile Nav Drawer -->
+  @if (isMobileMenuOpen()) {
+  <div class="mobile-menu-drawer">
+    <ul>
+      <li><a routerLink="/" (click)="closeMobileMenu()"><i class="bi bi-house-door me-2"></i> Home</a></li>
+      <li><a routerLink="/about" (click)="closeMobileMenu()"><i class="bi bi-info-circle me-2"></i> About Us</a></li>
+      <li><a routerLink="/departments" (click)="closeMobileMenu()"><i class="bi bi-grid-3x3-gap me-2"></i>
+          Departments</a></li>
+      <li><a routerLink="/faculty" (click)="closeMobileMenu()"><i class="bi bi-people me-2"></i> Faculty</a></li>
+      <li><a routerLink="/contact" (click)="closeMobileMenu()"><i class="bi bi-envelope me-2"></i> Contact &
+          Admission</a></li>
+    </ul>
+  </div>
+  }
+</header>
