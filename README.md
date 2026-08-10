@@ -1,194 +1,160 @@
 # Apex College Web Portal
 
-An interactive, responsive, and modern web application built for **Apex College of Arts, Science & Commerce**. Designed with **Angular 20**, **Angular Signals**, **TypeScript**, and a custom **SCSS design system**, this application provides a seamless browsing experience for students, faculty, and prospective applicants.
+A website for **Apex College of Arts, Science & Commerce**. Built using **Angular 20**, **Angular Signals**, **TypeScript**, and **SCSS**, this application allows users to explore college departments, view faculty profiles, learn about campus history and facilities, and submit online admission inquiries.
 
 ---
 
-## Key Features & Functionality
+## Key Features
 
-### 1. Dynamic Home Page (`/`)
-- **Hero Banner**: Engaging landing section with clear call-to-action buttons to explore departments and submit admission inquiries.
-- **College Overview Stats**: Dynamic stats displaying total departments, faculty members, enrolled students, and placement rate.
-- **Featured Departments**: Highlighted cards showcasing key academic programs across Arts, Science, and Commerce.
-- **Interactive Campus Gallery**: Lightbox modal preview for exploring campus facilities, events, and student life.
-- **Student & Alumni Testimonials**: Carousel displaying feedback and career achievements of college alumni.
-- **Interactive FAQ Accordion**: Expandable Q&A section providing quick answers to common admission and campus questions.
+### 1. Home Page (`/`)
+- **Hero Section**: Welcome banner with NAAC accreditation badge and direct links to apply (`/contact`) or browse programs (`/departments`).
+- **College Statistics**: Displays total active students, faculty count, and placement rate dynamically loaded from data services.
+- **About Preview**: Highlights college legacy and key features with a link to the About Us page.
+- **Featured Departments**: Cards showcasing top academic departments with degree duration and faculty count.
+- **Campus Life Gallery**: Image gallery displaying campus facilities, laboratories, and grounds.
+- **Alumni Testimonials**: Reviews and star ratings from former students.
 
 ### 2. Academic Departments (`/departments` & `/departments/:id`)
-- **Category Filtering**: Filter departments by academic stream (**Arts**, **Science**, **Commerce**).
-- **Live Search**: Instant real-time search across department names, codes, and descriptions.
-- **Detailed Department View**: In-depth page for each department featuring:
-  - Head of Department (HOD) profile and message
-  - Degree offerings, intake capacity, and program duration
-  - Fee structure breakdown per semester/year
-  - Departmental facilities and lab equipment details
-  - Directory of faculty members assigned to the department
-  - Quick contact/inquiry modal launcher
+- **Departments List (`/departments`)**:
+  - Filter departments by category (**All**, **Science**, **Commerce**, **Arts**).
+  - Live search by department name, code, or description.
+  - Department cards displaying degree duration, faculty count, and direct link to details.
+- **Department Detail Page (`/departments/:id`)**:
+  - Department overview, Head of Department (HOD) name, established year, and student count.
+  - List of degree courses offered with duration and course descriptions.
+  - Department facilities list.
+  - Assigned faculty members list with link to full faculty directory.
+  - Inquiry card with a direct button to submit an admission form.
 
 ### 3. Faculty Directory (`/faculty`)
-- **Searchable Roster**: Instant filtering by faculty member name, qualification, or research domain.
-- **Department Filter**: Scope faculty members by specific academic department.
-- **Detailed Faculty Cards**: Shows designation, qualifications, contact email, teaching experience, biography, and research interests.
+- **Search & Filter**: Search faculty members by name, qualification, or specialization.
+- **Department Filter**: Dropdown menu to filter faculty by specific department.
+- **Faculty Cards**: Displays photo, designation, qualification, teaching experience, specialization, direct email link, and social links (LinkedIn, ResearchGate, Twitter).
+- **Reset Filters**: Action button to clear search and filters when no results are found.
 
-### 4. About Apex College (`/about`)
-- **Vision & Mission**: Educational objectives and institutional values.
-- **Leadership Team**: Profiles of Principal, Dean, and Management Board.
-- **History & Milestones**: Timeline of college establishment and growth.
-- **Accreditations & Approvals**: Information on NAAC accreditation ratings and university affiliations.
+### 4. About Us (`/about`)
+- **College Overview**: Information about college history, NAAC 'A+' accreditation rating, and campus facilities.
+- **Vision & Mission**: Statements outlining educational goals and core institutional values.
+- **Principal's Message**: Welcome note from Principal Dr. S. K. Deshpande.
+- **History & Milestones**: Vertical timeline tracking college growth from 1989 to 2023.
+- **Campus Facilities**: Information cards for computing labs, central digital library, science labs, and sports facilities.
 
 ### 5. Contact & Admission Inquiry (`/contact`)
-- **Interactive Admission Form**: Full validation for student inquiries with error handling.
-- **Custom Form Controls**: Custom dropdowns (`app-select`), input fields (`app-input`), and submission state handlers.
-- **Async Form Handler**: Simulated asynchronous submission state with loading spinner and success confirmation feedback.
-- **Campus Information**: Physical address, direct telephone contacts, official email, visiting hours, and campus location details.
-
-### 6. Custom Reusable UI Component Library
-The application features a modular suite of accessible, standalone UI components:
-- `app-button`: Custom button component supporting `primary`, `secondary`, `outline`, and `text` variants in multiple sizes.
-- `app-card`: Flexible elevation card container with custom header, body, and footer content slots.
-- `app-input`: Accessible text input field with error messaging, icons, and reactive state integration.
-- `app-select`: Custom-styled, keyboard-accessible dropdown select component.
-- `app-modal`: Backdrop modal dialog for gallery previews and quick actions.
-- `app-accordion`: Expandable accordion container for FAQs and expandable content.
-- `app-loader`: Animated spinner component for loading states and async requests.
-- `app-section-title`: Reusable section heading component with badge, main title, and description text.
+- **Admission Form**: Reactive form to submit inquiries (Full Name, Email, Mobile Number, Course Interested, Category, Address, Message).
+- **Form Validation**: Real-time validation for required fields, email format, and 10-digit mobile number pattern.
+- **Submission Modal**: Dialog box with loading spinner and success confirmation containing a reference number.
+- **FAQ Accordion**: Expandable frequently asked questions section for common admission questions.
+- **Contact Details**: Physical address, phone numbers, email address, office hours, and location information.
 
 ---
 
-## Technology Stack
+## Reusable UI Components
+
+- `app-button`: Customizable button supporting `primary`, `secondary`, `outline`, and `text` styles, different sizes, and full-width mode.
+- `app-card`: Container card with header, body, and footer content slots with optional hover effects.
+- `app-input`: Text input component with label, placeholder, error styling, and reactive form support.
+- `app-select`: Dropdown select component supporting option groups and reactive form control integration.
+- `app-modal`: Modal overlay dialog with backdrop and close handler.
+- `app-accordion`: Expandable accordion container for Q&A items.
+- `app-loader`: Loading spinner indicator for pending states.
+- `app-section-title`: Section heading component with badge, main title, and description text.
+
+---
+
+## Tech Stack
 
 | Technology | Role |
 |---|---|
-| **Angular 20** | Modern web framework utilizing Standalone Components |
-| **Angular Signals** | Fine-grained reactive state management (`signal`, `computed`, `asReadonly`) |
-| **TypeScript 5.8** | Type-safe application logic & data models |
-| **SCSS (Sass)** | Custom modular design system using CSS variables, grid, & flexbox |
-| **Angular Router** | Client-side routing with page title integration & lazy loading |
-| **Angular HttpClient** | Asynchronous dataset loading |
+| **Angular 20** | Web framework using Standalone Components |
+| **Angular Signals** | Reactive state management (`signal`, `computed`, `asReadonly`) |
+| **TypeScript 5.8** | Type safety and data modeling |
+| **SCSS** | Modular styling using CSS variables, flexbox, and grid |
+| **Bootstrap Icons** | Icon library (`bi-*`) |
+| **HttpClient** | Asynchronous loading of local JSON datasets |
 
 ---
 
-##  Project Structure
+## Project Structure
 
 ```
 collage-website/
-├── public/
-│   └── data/                    # Mock JSON Datasets
-│       ├── departments.json     # Department records & details
-│       ├── faculty.json         # Faculty directory data
-│       ├── faqs.json            # FAQ items
-│       ├── gallery.json         # Campus gallery items
-│       └── testimonials.json   # Student feedback
-├── src/
-│   ├── app/
-│   │   ├── components/
-│   │   │   ├── common/          # Reusable UI Components
-│   │   │   │   ├── accordion/
-│   │   │   │   ├── button/
-│   │   │   │   ├── card/
-│   │   │   │   ├── input/
-│   │   │   │   ├── loader/
-│   │   │   │   ├── modal/
-│   │   │   │   ├── section-title/
-│   │   │   │   └── select/
-│   │   │   └── layout/          # Layout Components
-│   │   │       ├── footer/
-│   │   │       └── navbar/
-│   │   ├── models/              # TypeScript Interfaces & Types
-│   │   │   ├── admission.model.ts
-│   │   │   ├── common.model.ts
-│   │   │   ├── department.model.ts
-│   │   │   └── faculty.model.ts
-│   │   ├── pages/               # Application Page Views
-│   │   │   ├── about/
-│   │   │   ├── contact/
-│   │   │   ├── department-detail/
-│   │   │   ├── departments/
-│   │   │   ├── faculty/
-│   │   │   └── home/
-│   │   ├── services/            # Angular Data Services
-│   │   │   ├── admission.service.ts
-│   │   │   └── college-data.service.ts
-│   │   ├── app.config.ts        # App Configuration & Providers
-│   │   ├── app.routes.ts        # Application Route Definitions
-│   │   └── app.ts               # Root Component
-│   ├── styles.scss              # Global SCSS variables & utility styles
-│   ├── main.ts                  # Application Entry Point
-│   └── index.html               # Main HTML Template
-├── angular.json                 # Angular CLI Workspace Configuration
-├── package.json                 # Project Dependencies & Scripts
-└── tsconfig.json                # TypeScript Compiler Configuration
+├── README.md                    # Project documentation
+└── collage-website/             # Angular application root
+    ├── public/
+    │   └── data/                # Mock JSON Datasets
+    │       ├── departments.json # Department records
+    │       ├── faculty.json     # Faculty directory data
+    │       ├── faqs.json        # FAQ Q&A items
+    │       ├── gallery.json     # Campus gallery images
+    │       └── testimonials.json # Alumni reviews
+    ├── src/
+    │   ├── app/
+    │   │   ├── components/
+    │   │   │   ├── common/      # Reusable UI components
+    │   │   │   └── layout/      # Navbar & Footer layout components
+    │   │   ├── models/          # TypeScript models & interfaces
+    │   │   ├── pages/           # Application views (Home, About, Departments, Detail, Faculty, Contact)
+    │   │   ├── services/        # Angular data services (CollegeDataService, AdmissionService)
+    │   │   ├── app.config.ts    # Application configuration
+    │   │   ├── app.routes.ts    # Application routes
+    │   │   └── app.ts           # Root component
+    │   ├── styles.scss          # Global SCSS variables & utilities
+    │   ├── main.ts              # Entry point
+    │   └── index.html           # Main HTML file
+    ├── angular.json             # Angular CLI workspace config
+    ├── package.json             # Project dependencies & scripts
+    └── tsconfig.json            # TypeScript compiler configuration
 ```
 
 ---
 
-## Setup & Installation Instructions
+## Setup & Installation
 
 ### Prerequisites
-Ensure you have the following installed on your system:
-- **Node.js**: `v18.x` or `v20.x` (or higher)
-- **npm**: `v9.x` or `v10.x`
-- **Angular CLI**: `v20.x` (Optional, can run commands via `npx ng`)
+- **Node.js**: `v18.x` or higher
+- **npm**: `v9.x` or higher
 
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-cd collage-website
-```
+### Steps
 
-### 2. Navigate to Project Directory
-If inside the root workspace folder, enter the project directory:
-```bash
-cd collage-website
-```
+1. **Navigate to the application folder**:
+   ```bash
+   cd collage-website/collage-website
+   ```
 
-### 3. Install Dependencies
-Run npm install to install all required packages:
-```bash
-npm install
-```
+2. **Install project dependencies**:
+   ```bash
+   npm install
+   ```
 
-### 4. Start Development Server
-Run the local dev server:
-```bash
-npm start
-```
-*(or `npx ng serve`)*
+3. **Start the local development server**:
+   ```bash
+   npm start
+   ```
 
-Open your browser and navigate to:
-```
-http://localhost:4200/
-```
-The application will auto-reload whenever source files are modified.
-
-### 5. Build for Production
-To generate a production build:
-```bash
-npm run build
-```
-The build artifacts will be stored in the `dist/collage-website/` directory.
+4. Open `http://localhost:4200/` in your browser.
 
 ---
 
 ## Available NPM Scripts
 
-| Command | Action | Description |
-|---|---|---|
-| `npm start` | `ng serve` | Starts the dev server on `http://localhost:4200/` |
-| `npm run build` | `ng build` | Compiles the production build into `dist/` |
-| `npm run watch` | `ng build --watch --configuration development` | Builds in dev mode and watches for file changes |
-| `npm test` | `ng test` | Runs unit tests using Karma and Jasmine |
+| Command | Description |
+|---|---|
+| `npm start` | Starts the dev server on `http://localhost:4200/` |
+| `npm run build` | Builds the production bundle in `dist/collage-website/` |
+| `npm run watch` | Builds in development mode and watches for file changes |
+| `npm test` | Runs unit tests using Karma and Jasmine |
 
 ---
 
 ## Data Architecture
 
-- **Static JSON Files**: Located in `public/data/` (`departments.json`, `faculty.json`, `faqs.json`, `gallery.json`, `testimonials.json`).
-- **`CollegeDataService`**: Fetches datasets via `HttpClient` upon initialization and stores them in Angular Signals. Exposes `computed` signals for live filtering and searching with reactive updates.
-- **`AdmissionService`**: Manages admission inquiry form submissions with state signals (`isSubmitting`, `isSuccess`, `errorMessage`).
+- **Static JSON Files**: Stored in `public/data/` (`departments.json`, `faculty.json`, `faqs.json`, `gallery.json`, `testimonials.json`).
+- **`CollegeDataService`**: Fetches datasets with `HttpClient` on initialization and stores them in Angular Signals. Exposes `computed` signals for live department and faculty filtering.
+- **`AdmissionService`**: Manages form submission state (`isSubmitting`, `isSuccess`, `errorMessage`) with simulated delay.
 
 ---
 
 ## License
 
-This project is developed for educational and institutional demonstration purposes.
+This project is created for educational and demonstration purposes.
+
