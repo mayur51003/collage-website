@@ -48,8 +48,13 @@ A website for **Apex College of Arts, Science & Commerce**. Built using **Angula
 
 ---
 
-## Reusable UI Components
+## Reusable Components
 
+### 1. Layout Components (`src/app/components/layout/`)
+- `app-navbar`: Top header navigation with college branding, active page route links (`Home`, `About`, `Departments`, `Faculty`, `Contact`), mobile menu drawer, and "Apply Now" button.
+- `app-footer`: Site-wide footer containing college description, social media links, quick navigation links, academic departments list, direct contact details, and copyright bar.
+
+### 2. Common UI Components (`src/app/components/common/`)
 - `app-button`: Customizable button supporting `primary`, `secondary`, `outline`, and `text` styles, different sizes, and full-width mode.
 - `app-card`: Container card with header, body, and footer content slots with optional hover effects.
 - `app-input`: Text input component with label, placeholder, error styling, and reactive form support.
