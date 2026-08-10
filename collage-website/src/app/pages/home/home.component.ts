@@ -14,7 +14,13 @@ import { Button } from '../../components/common/button/button.component';
 export class Home {
   private dataService = inject(CollegeDataService);
   stats = computed(() => this.dataService.getCollegeStats());
-  featuredDepartments = computed(() => this.dataService.departments().slice(0, 3));
+  featuredDepartments = computed(() => {
+    const all = this.dataService.departments();
+    const categories = ['Science', 'Commerce', 'Arts'] as const;
+    return categories
+      .map(cat => all.find(d => d.category === cat))
+      .filter((d): d is NonNullable<typeof d> => !!d);
+  });
   testimonials = this.dataService.testimonials;
   gallery = this.dataService.gallery;
   highlights = this.dataService.highlights;
