@@ -11,6 +11,7 @@ A website for **Apex College of Arts, Science & Commerce**. Built using **Angula
 - **College Statistics**: Displays total active students, faculty count, and placement rate dynamically loaded from data services.
 - **About Preview**: Highlights college legacy and key features with a link to the About Us page.
 - **Featured Departments**: Cards showcasing top academic departments with degree duration and faculty count.
+- **Key Highlights & Excellence**: Interactive highlight cards detailing AI research labs, top corporate placements, global exposure, scholarships, eco-friendly smart campus, and student clubs, along with an admissions callout banner.
 - **Campus Life Gallery**: Image gallery displaying campus facilities, laboratories, and grounds.
 - **Alumni Testimonials**: Reviews and star ratings from former students.
 
@@ -91,6 +92,7 @@ collage-website/
     │       ├── faculty.json     # Faculty directory data
     │       ├── faqs.json        # FAQ Q&A items
     │       ├── gallery.json     # Campus gallery images
+    │       ├── highlights.json  # Key campus highlights data
     │       └── testimonials.json # Alumni reviews
     ├── src/
     │   ├── app/
@@ -153,7 +155,7 @@ collage-website/
 
 ## Data Architecture
 
-- **Static JSON Files**: Stored in `public/data/` (`departments.json`, `faculty.json`, `faqs.json`, `gallery.json`, `testimonials.json`).
+- **Static JSON Files**: Stored in `public/data/` (`departments.json`, `faculty.json`, `faqs.json`, `gallery.json`, `highlights.json`, `testimonials.json`).
 - **`CollegeDataService`**: Fetches datasets with `HttpClient` on initialization and stores them in Angular Signals. Exposes `computed` signals for live department and faculty filtering.
 - **`AdmissionService`**: Manages form submission state (`isSubmitting`, `isSuccess`, `errorMessage`) with simulated delay.
 
@@ -162,4 +164,3 @@ collage-website/
 ## License
 
 This project is created for educational and demonstration purposes.
-
