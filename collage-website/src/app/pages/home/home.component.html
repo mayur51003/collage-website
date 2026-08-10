@@ -116,6 +116,53 @@
     </div>
   </div>
 </section>
+<!-- Key Highlights Section -->
+<section class="highlights-section section-padding">
+  <div class="container">
+    <app-section-title badge="WHY CHOOSE APEX" title="Key Highlights & Excellence"
+      subtitle="Discover what makes Apex College a premier destination for holistic education, innovation, and career success.">
+    </app-section-title>
+    <div class="highlights-grid">
+      @for (item of highlights(); track item.id) {
+        <div class="highlight-card">
+          <div class="highlight-header">
+            <div class="highlight-icon-box" [style.background]="item.gradient">
+              <i class="bi" [class]="item.icon"></i>
+            </div>
+            <span class="highlight-badge">{{ item.badge }}</span>
+          </div>
+          <h3 class="highlight-title">{{ item.title }}</h3>
+          <p class="highlight-desc">{{ item.description }}</p>
+          <div class="highlight-footer">
+            <span class="highlight-metrics"><i class="bi bi-check2-circle"></i> {{ item.metrics }}</span>
+          </div>
+        </div>
+      }
+    </div>
+
+    <!-- Callout Banner -->
+    <div class="highlights-callout">
+      <div class="callout-content">
+        <div class="callout-text">
+          <h3>Ready to Begin Your Journey at Apex College?</h3>
+          <p>Admissions for the upcoming academic year are now open. Reserve your seat today!</p>
+        </div>
+        <div class="callout-action">
+          <a routerLink="/contact">
+            <app-button variant="primary" size="lg">
+              Apply Now <i class="bi bi-arrow-right"></i>
+            </app-button>
+          </a>
+          <a routerLink="/about">
+            <app-button variant="outline" size="lg" class="btn-callout-light">
+              Learn More <i class="bi bi-info-circle"></i>
+            </app-button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- Gallery Preview Section -->
 <section class="gallery-preview-section section-padding">
   <div class="container">

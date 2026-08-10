@@ -1,0 +1,56 @@
+[
+  {
+    "id": "h1",
+    "icon": "bi-cpu-fill",
+    "title": "Advanced AI & Research Labs",
+    "badge": "INNOVATION",
+    "description": "Cutting-edge laboratories powered by modern hardware and high-performance computing centers for advanced student research.",
+    "metrics": "15+ Specialized Labs",
+    "gradient": "linear-gradient(135deg, #3b82f6, #1d4ed8)"
+  },
+  {
+    "id": "h2",
+    "icon": "bi-briefcase-fill",
+    "title": "Top Corporate Placements",
+    "badge": "CAREERS",
+    "description": "Strong industry ties with over 150+ leading global companies visiting annually for campus recruitment.",
+    "metrics": "150+ Hiring Partners",
+    "gradient": "linear-gradient(135deg, #10b981, #047857)"
+  },
+  {
+    "id": "h3",
+    "icon": "bi-globe2",
+    "title": "Global Academic Exposure",
+    "badge": "GLOBAL",
+    "description": "Exchange programs, international research seminars, and foreign university tie-ups for comprehensive career development.",
+    "metrics": "20+ Global Tie-ups",
+    "gradient": "linear-gradient(135deg, #8b5cf6, #6d28d9)"
+  },
+  {
+    "id": "h4",
+    "icon": "bi-award-fill",
+    "title": "Scholarships & Merit Grants",
+    "badge": "FINANCIAL AID",
+    "description": "Generous financial aid and merit awards providing equal opportunity to talented students across all backgrounds.",
+    "metrics": "₹1 Cr+ Awarded Yearly",
+    "gradient": "linear-gradient(135deg, #f59e0b, #b45309)"
+  },
+  {
+    "id": "h5",
+    "icon": "bi-wifi",
+    "title": "Eco-Friendly Smart Campus",
+    "badge": "CAMPUS",
+    "description": "100% Wi-Fi enabled campus with solar power integration, green spaces, and 24/7 digital library access.",
+    "metrics": "50 Acres Green Campus",
+    "gradient": "linear-gradient(135deg, #06b6d4, #0e7490)"
+  },
+  {
+    "id": "h6",
+    "icon": "bi-controller",
+    "title": "30+ Student Clubs & Sports",
+    "badge": "COMMUNITY",
+    "description": "Dynamic extracurricular ecosystem including tech hackathons, cultural festivals, sports arenas, and leadership clubs.",
+    "metrics": "30+ Active Clubs",
+    "gradient": "linear-gradient(135deg, #ec4899, #be185d)"
+  }
+]

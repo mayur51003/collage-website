@@ -84,7 +84,13 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0 clamp(0.85rem, 3vw, 1.25rem);
 }
 
-/* Header Banner Spacing for Inner Pages */
 .page-header, .dept-hero-banner {
   margin-bottom: clamp(0.75rem, 1.5vw, 1.25rem) !important;
 }
+
+/* Helper Utilities */
+.text-center { text-align: center; }
+.mt-4 { margin-top: clamp(1.25rem, 3vw, 2rem); }
+.w-full { width: 100%; }
+.text-amber { color: var(--accent-amber); }
+

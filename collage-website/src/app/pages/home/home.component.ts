@@ -17,4 +17,5 @@ export class Home {
   featuredDepartments = computed(() => this.dataService.departments().slice(0, 3));
   testimonials = this.dataService.testimonials;
   gallery = this.dataService.gallery;
+  highlights = this.dataService.highlights;
 }

@@ -2,7 +2,7 @@ import { computed, inject, Injectable, signal } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { Department, DepartmentCategory } from "../models/department.model";
 import { Faculty } from "../models/faculty.model";
-import { FAQItem, GalleryItem, Testimonial } from "../models/common.model";
+import { FAQItem, GalleryItem, HighlightItem, Testimonial } from "../models/common.model";
 
 @Injectable({
   providedIn: 'root'
@@ -15,6 +15,7 @@ export class CollegeDataService {
   private testimonialsSignal = signal<Testimonial[]>([]);
   private faqsSignal = signal<FAQItem[]>([]);
   private gallerySignal = signal<GalleryItem[]>([]);
+  private highlightsSignal = signal<HighlightItem[]>([]);
 
   departmentSearchQuery = signal<string>('');
   selectedCategory = signal<DepartmentCategory | 'All'>('All');
@@ -26,6 +27,7 @@ export class CollegeDataService {
   testimonials = this.testimonialsSignal.asReadonly();
   faqs = this.faqsSignal.asReadonly();
   gallery = this.gallerySignal.asReadonly();
+  highlights = this.highlightsSignal.asReadonly();
 
   constructor() {
     this.loadMockData();
@@ -55,6 +57,11 @@ export class CollegeDataService {
     this.http.get<GalleryItem[]>('data/gallery.json').subscribe({
       next: (data) => this.gallerySignal.set(data),
       error: (err) => console.error('Failed to load gallery.json', err)
+    });
+
+    this.http.get<HighlightItem[]>('data/highlights.json').subscribe({
+      next: (data) => this.highlightsSignal.set(data),
+      error: (err) => console.error('Failed to load highlights.json', err)
     });
   }
 

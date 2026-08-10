@@ -22,3 +22,13 @@ export interface GalleryItem {
   imageUrl: string;
   caption?: string;
 }
+
+export interface HighlightItem {
+  id: string;
+  icon: string;
+  title: string;
+  badge: string;
+  description: string;
+  metrics: string;
+  gradient: string;
+}
